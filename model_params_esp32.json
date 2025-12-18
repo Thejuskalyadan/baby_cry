@@ -1,0 +1,17 @@
+{
+  "feature": "mfcc",
+  "threshold": 0.5,
+  "sr": 16000,
+  "duration_sec": 3.0,
+  "n_mfcc": 13,
+  "n_mels": 40,
+  "fmin": 20,
+  "fmax": 4000,
+  "frame_win": 480,
+  "frame_hop": 160,
+  "downsample_time_by": 2,
+  "label_order": [
+    "non_cry",
+    "cry"
+  ]
+}
