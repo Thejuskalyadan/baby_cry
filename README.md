@@ -1,4 +1,4 @@
-# 👶 Baby Cry Detection System (Desktop & ESP32)
+# Baby Cry Detection System (Desktop & ESP32)
 
 A machine learning–based audio classification system that detects baby cry sounds using MFCC features.  
 The project includes **two deployment paths**:  
